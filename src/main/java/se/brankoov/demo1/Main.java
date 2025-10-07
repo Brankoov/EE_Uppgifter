@@ -4,6 +4,9 @@ package se.brankoov.demo1;
 public class Main {
     public static void main(String[] args) {
 
+        System.out.println(AnimalUtil.kind(new DogM()));
+        System.out.println(AnimalUtil.kind(new Snake()));
+
 
         Animal a1 = new Dog();
         Animal a2 = new Cat();
