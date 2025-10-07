@@ -1,0 +1,2 @@
+rootProject.name = "EE_Uppgifter"
+
