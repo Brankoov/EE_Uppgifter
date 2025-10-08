@@ -1,0 +1,9 @@
+package se.brankoov.demo1.service;
+
+public class JpaStudentService implements StudentService {
+    @Override
+    public String getStudentInfo(Long id) {
+
+        return null;
+    }
+}
