@@ -6,6 +6,8 @@ import org.springframework.stereotype.Service;
 @Primary
 @Service
 public class JpaStudentService implements StudentService
+
+    //Uppgift 6 kördes denna eftersom den är annoterad med @Primary!
 {
     @Override
     public String getStudentInfo (Long id) {
